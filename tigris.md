@@ -1,5 +1,5 @@
 <h1>Fehér Tigris</h1>
-
+    
 A fehér tigris egy ritka és lenyűgöző állatfaj, amely a bengáli tigris (<i>Panthera tigris tigris</i>) mutációja következtében jön létre. A fehér tigris nem külön faj, hanem egy genetikai variáns, amely a bengáli tigrisek között fordul elő. A fehér szín a tigriseknél egy recesszív génmutáció következménye, amely a narancssárga szőrzetet helyettesíti hófehér szőrzettel, miközben a fekete csíkok megmaradnak. Ez a mutáció csak akkor jelentkezik, ha mindkét szülő hordozza ezt a gént, így a fehér tigrisek rendkívül ritkák a természetben.
 
 <h2>Fizikai jellemzők</h2>
@@ -9,3 +9,15 @@ A fehér tigrisek testfelépítése és biológiai jellemzőik alapvetően megeg
 <h3>A fehér szőrzet hatása a túlélésre</h3>
 
 Bár a fehér tigrisek rendkívüli szépségükkel elbűvölik az embereket, fontos megjegyezni, hogy a génmutációval járó színesedés nem mindig előnyös a tigrisek számára. A fehér szőrzet miatt ezek az állatok kevésbé álcázottak, és nehezebben olvadnak bele a természetes környezetükbe, ami megnehezíti számukra a vadászatot és a túlélést.
+
+<h2>Genetikai kihívások</h2>
+
+Az első fehér tigris, akit dokumentáltak, egy <b>Mohan</b> nevű hím tigris volt, és 1951-ben született Indiában. Mohant rendkívüli vonzereje miatt sokáig fogságban tartották, és utódokat is nemzett. Azóta a fehér tigriseket mesterségesen tenyésztették, hogy kihasználják különleges megjelenésüket, különösen cirkuszi előadásokban és állatkertekben. Azonban a túlzott szaporításuk és az alacsony genetikai változatosság miatt számos egészségi problémával kell szembenézniük.
+
+A fehér tigrisekkel kapcsolatos leggyakoribb genetikai problémák a következőek:
+
+<ul>
+    <li>Szemproblémák: A fehér tigrisek gyakran szenvednek nystagmustól, vagyis a szemek akaratlan mozgásától, ami látásproblémákat okozhat.</li>
+    <li>Bél- és emésztési zavarok: A fehér tigrisek néha szenvednek emésztési problémáktól, mivel az ősi genetikai állományuk gyengébb, és nem rendelkeznek a normál bengáli tigrisek erősebb immunrendszerével.</li>
+    <li>Csont- és izomrendellenességek: A túlzott inbreeding (rokonok közötti párosodás) gyakran vezet csontproblémákhoz, például görbe lábakhoz vagy ízületi rendellenességekhez.</li>
+</ul>
